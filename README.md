@@ -12,7 +12,7 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 
 ## Ne gerekir
 - Bir hesap bir bilgisayarda çalışır. Tarayıcıdan bir odaya katılan misafirden hesap istenmez.
-- Tek başına oynayan ya da oda açan kişinin bir yapay zeka erişimi olmalı: Claude Code, Codex ya da Antigravity oturumu veya NVIDIA API anahtarı. Kota yalnız onun hesabından gider.
+- Tek başına oynayan ya da oda açan kişinin bir yapay zeka erişimi olmalı: Claude Code, Codex ya da Antigravity oturumu veya NVIDIA, Google Gemini, OpenRouter, Groq ya da OpenAI anahtarı. Anahtarı oyunun içinden bağlarsın. Kota yalnız onun hesabından gider.
 
 ## Özellikler
 - Oyunla gelen altı özgün macera, tek tuşla inen ücretsiz resmî maceralar
@@ -20,7 +20,7 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 - Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme
 
 ## Gizlilik
-Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Hesabının silinmesini istersen bu depoda bir kayıt (issue) aç, e-posta adresini oraya yazma.
+Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Sorun bildirirsen yazdığın metin ve gönderirsen gözden geçirdiğin hata günlüğü de sunucuya gider. Bağladığın yapay zeka anahtarı yalnız bilgisayarında, şifreli durur. Hesabını Ayarlar ekranından silebilirsin. Lisansında kısıtlama varsa lisans kaydı kalır.
 
 Bu depoda yalnız kurulum dosyaları yayınlanır.
 
