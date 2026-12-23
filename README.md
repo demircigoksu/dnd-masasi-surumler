@@ -5,16 +5,22 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 ## Kurulum
 1. [Son sürümden](../../releases/latest) `DnD-Masasi-Kurulum.exe` dosyasını indir ve çalıştır.
 2. Dosya imzasız olduğu için Windows uyarabilir: **Ek bilgi > Yine de çalıştır**.
-3. Uzaktaki arkadaşlarınla oynayacaksan **Radmin VPN'i de kur** kutusunu işaretli bırak.
+3. Uzaktaki arkadaşlarınla oynayacaksan kurulumda **Radmin VPN'i de kur** kutusunu işaretli bırak.
+4. Oyun açılınca e-postanla ücretsiz hesap aç. Gelen doğrulama bağlantısına tıklayınca lisansın kendiliğinden bağlanır ve oyun açılır. E-posta gelmezse gereksiz (spam) klasörüne bak.
 
-İlk açılışta üç dakikalık alıştırma var. Bağlanma adımları oyundaki **Nasıl oynanır** rehberinde.
+İlk açılışta üç dakikalık alıştırma var. Yeni sürümler oyunun içinden kurulur, kayıtların yerinde kalır.
 
 ## Ne gerekir
-- Bir odaya katılmak için hiçbir hesap gerekmez.
+- Bir hesap bir bilgisayarda çalışır. Tarayıcıdan bir odaya katılan misafirden hesap istenmez.
 - Tek başına oynayan ya da oda açan kişinin bir yapay zeka erişimi olmalı: Claude Code, Codex ya da Antigravity oturumu veya NVIDIA API anahtarı. Kota yalnız onun hesabından gider.
 
 ## Özellikler
-Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme.
+- Oyunla gelen altı özgün macera, tek tuşla inen ücretsiz resmî maceralar
+- Kendi modülünü PDF olarak ekleme: yapay zeka kişileri, mekanları, karşılaşmaları ve görevleri ayıklayıp DM'e verir
+- Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme
+
+## Gizlilik
+Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Hesabının silinmesini istersen bu depoda bir kayıt (issue) aç, e-posta adresini oraya yazma.
 
 Bu depoda yalnız kurulum dosyaları yayınlanır.
 
