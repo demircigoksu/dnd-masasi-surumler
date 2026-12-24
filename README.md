@@ -5,8 +5,7 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 ## Kurulum
 1. [Son sürümden](../../releases/latest) `DnD-Masasi-Kurulum.exe` dosyasını indir ve çalıştır.
 2. Dosya imzasız olduğu için Windows uyarabilir: **Ek bilgi > Yine de çalıştır**.
-3. Uzaktaki arkadaşlarınla oynayacaksan kurulumda **Radmin VPN'i de kur** kutusunu işaretli bırak.
-4. Oyun açılınca e-postanla ücretsiz hesap aç. Gelen doğrulama bağlantısına tıklayınca lisansın kendiliğinden bağlanır ve oyun açılır. E-posta gelmezse gereksiz (spam) klasörüne bak.
+3. Oyun açılınca e-postanla ücretsiz hesap aç. Gelen doğrulama bağlantısına tıklayınca lisansın kendiliğinden bağlanır ve oyun açılır. E-posta gelmezse gereksiz (spam) klasörüne bak.
 
 İlk açılışta üç dakikalık alıştırma var. Yeni sürümler oyunun içinden kurulur, kayıtların yerinde kalır.
 
@@ -17,10 +16,12 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 ## Özellikler
 - Oyunla gelen altı özgün macera, tek tuşla inen ücretsiz resmî maceralar
 - Kendi modülünü PDF olarak ekleme: yapay zeka kişileri, mekanları, karşılaşmaları ve görevleri ayıklayıp DM'e verir
+- Yalnız davet bağlantısıyla uzaktan oynama: arkadaşların uygulamadan ya da telefonun tarayıcısından katılır, sanal ağ programı gerekmez
+- Hazır saldırı ve büyü düğmeleri, büyü seçimi, alt sınıflar, konsantrasyon takibi, dükkan, gezi haritası, başarımlar ve PDF karakter kağıdı
 - Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme
 
 ## Gizlilik
-Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Sorun bildirirsen yazdığın metin ve gönderirsen gözden geçirdiğin hata günlüğü de sunucuya gider. Bağladığın yapay zeka anahtarı yalnız bilgisayarında, şifreli durur. Hesabını Ayarlar ekranından silebilirsin. Lisansında kısıtlama varsa lisans kaydı kalır.
+Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Sorun bildirirsen yazdığın metin ve gönderirsen gözden geçirdiğin hata günlüğü de sunucuya gider. İnternet odası açarsan oda trafiği Cloudflare'in ücretsiz geçici tünelinden geçer; oda kapanınca adres geçersiz olur. Bağladığın yapay zeka anahtarı yalnız bilgisayarında, şifreli durur. Hesabını Ayarlar ekranından silebilirsin. Lisansında kısıtlama varsa lisans kaydı kalır.
 
 Bu depoda yalnız kurulum dosyaları yayınlanır.
 
@@ -30,5 +31,6 @@ This work includes material taken from the System Reference Document 5.1 ("SRD 5
 
 - SRD verisinin JSON biçimi: https://github.com/5e-bits/5e-database
 - Yazı tipleri: Newsreader ve Outfit, SIL Open Font License 1.1.
+- İnternet odası, ilk kullanımda Cloudflare'den indirilen cloudflared aracını kullanır (Apache License 2.0): https://github.com/cloudflare/cloudflared
 
 Bu, ticari olmayan bir hayran projesidir. Wizards of the Coast ile bağlantısı yoktur ve onun tarafından onaylanmamıştır.
