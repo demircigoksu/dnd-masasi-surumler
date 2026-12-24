@@ -17,7 +17,7 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 - Oyunla gelen altı özgün macera, tek tuşla inen ücretsiz resmî maceralar
 - Kendi modülünü PDF olarak ekleme: yapay zeka kişileri, mekanları, karşılaşmaları ve görevleri ayıklayıp DM'e verir
 - Yalnız davet bağlantısıyla uzaktan oynama: arkadaşların uygulamadan ya da telefonun tarayıcısından katılır, sanal ağ programı gerekmez
-- Hazır saldırı, büyü ve sınıf yeteneği düğmeleri, büyü seçimi, alt sınıflar, konsantrasyon takibi, dükkan, gezi haritası, başarımlar ve PDF karakter kağıdı
+- Hazır saldırı, büyü ve sınıf yeteneği düğmeleri, yaban biçimi, metabüyüler, büyü seçimi, alt sınıflar, konsantrasyon takibi, dükkan, gezi haritası, başarımlar ve PDF karakter kağıdı
 - Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme
 
 ## Gizlilik
