@@ -17,11 +17,11 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 - Oyunla gelen altı özgün macera, tek tuşla inen ücretsiz resmî maceralar
 - Kendi modülünü PDF olarak ekleme: yapay zeka kişileri, mekanları, karşılaşmaları ve görevleri ayıklayıp DM'e verir
 - Yalnız davet bağlantısıyla uzaktan oynama: arkadaşların uygulamadan ya da telefonun tarayıcısından katılır, sanal ağ programı gerekmez
-- Hazır saldırı ve büyü düğmeleri, büyü seçimi, alt sınıflar, konsantrasyon takibi, dükkan, gezi haritası, başarımlar ve PDF karakter kağıdı
+- Hazır saldırı, büyü ve sınıf yeteneği düğmeleri, büyü seçimi, alt sınıflar, konsantrasyon takibi, dükkan, gezi haritası, başarımlar ve PDF karakter kağıdı
 - Savaş haritası, yalnız DM'in gördüğü gizli eylemler, birbirini oyunda tanıyan karakterler, sesli sohbet, ortak sandık, görevler, konuşarak oynama ve oturumu hikaye olarak PDF'e dökme
 
 ## Gizlilik
-Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Sorun bildirirsen yazdığın metin ve gönderirsen gözden geçirdiğin hata günlüğü de sunucuya gider. İnternet odası açarsan oda trafiği Cloudflare'in ücretsiz geçici tünelinden geçer; oda kapanınca adres geçersiz olur. Bağladığın yapay zeka anahtarı yalnız bilgisayarında, şifreli durur. Hesabını Ayarlar ekranından silebilirsin. Lisansında kısıtlama varsa lisans kaydı kalır.
+Lisans sunucusunda yalnız e-postan, oyuncu adın, bilgisayarının geri çevrilemeyen bir özeti, kullandığın sürüm ve son giriş zamanın durur. Şifreni Firebase Authentication saklar, oyun hiçbir yere yazmaz. Karakterlerin, kayıtların ve modüllerin bilgisayarında kalır. Oyunun ve eklediğin modüllerin metni yalnız seçtiğin yapay zeka hizmetine gider. Sorun bildirirsen yazdığın metin ve gönderirsen gözden geçirdiğin hata günlüğü de sunucuya gider. İnternet odası açarsan oda trafiği Cloudflare'in ücretsiz geçici tünelinden geçer; oda kapanınca adres geçersiz olur. Sesli sohbet oyuncular arasında doğrudan ve şifreli gider; ağ izin vermezse ses ev sahibinin bilgisayarından (internet odasında Cloudflare tünelinden de) geçer, kaydedilmez. Bağladığın yapay zeka anahtarı yalnız bilgisayarında, şifreli durur. Hesabını Ayarlar ekranından silebilirsin. Lisansında kısıtlama varsa lisans kaydı kalır.
 
 Bu depoda yalnız kurulum dosyaları yayınlanır.
 
