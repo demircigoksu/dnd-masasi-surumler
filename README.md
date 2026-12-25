@@ -7,7 +7,7 @@ Zindan Efendisi'nin yapay zeka olduğu, Türkçe, metin tabanlı D&D 5e oyunu. T
 2. Dosya imzasız olduğu için Windows uyarabilir: **Ek bilgi > Yine de çalıştır**.
 3. Oyun açılınca **Google ile devam et** de ve tarayıcıda hesabını seç. İstersen e-postayla da ücretsiz hesap açabilirsin; o zaman gelen doğrulama bağlantısına tıklaman gerekir (gelmezse spam klasörüne bak). Hesabını yalnız ilk açılışta girersin.
 
-İlk açılışta oyun kendini anlatır: nasıl oynandığını, yapay zekanın neden gerektiğini ve nasıl bağlandığını gösterir, sonra beş dakikalık alıştırma başlar. Yeni sürümler oyunun içinden kurulur, kayıtların yerinde kalır.
+İlk açılışta oyun kendini anlatır: nasıl oynandığını, yapay zekanın neden gerektiğini ve nasıl bağlandığını gösterir, sonra beş dakikalık alıştırma başlar. Yeni sürümler kendiliğinden iner ve oyun ana menüdeyken kurulur, kayıtların yerinde kalır. Ayarlar'dan kapatabilirsin.
 
 ## Ne gerekir
 - Bir hesap bir bilgisayarda çalışır. Tarayıcıdan bir odaya katılan misafirden hesap istenmez.
